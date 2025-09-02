@@ -1,0 +1,4 @@
+/* navbar styles */
+.navbar-brand { color: #0d6efd; }
+.nav-link { color: #333; }
+.nav-link.active { color: #0d6efd; }
